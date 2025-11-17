@@ -1,0 +1,1 @@
+Welcome to the Patchwork Wiki. Any information that's too extensive for the README but not worth making specific ingame menu functionality for will end up here.
